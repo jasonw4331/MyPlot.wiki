@@ -1,0 +1,1 @@
+Welcome to the MyPlot wiki! This wiki will teach you everything you need to know about MyPlot, from the features to the commands, to the player permissions needed to have plots!
