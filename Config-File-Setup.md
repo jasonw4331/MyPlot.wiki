@@ -11,19 +11,29 @@ You can configure the plugin to your needs by editing the `config.yml` file foun
     #          |___/                        #
     #########################################
 
-
     # The language that should be used in MyPlot
-    # Available languages: eng, nl
+    # Available languages: eng, nl, vi, spa, chs, zho, deu
     #
     # English language pack by @Exxarion
     # Dutch language pack by @Wies
-    #
+    # Vietnamese language pack by @daany123
+    # Spanish language pack by @thelucyclub
+    # Chinese ( ROC ) pack by @jerryzooyoyo
+    # Chinese ( PRC ) pack by @jerryzooyoyo
+    # German language pack by @SalmonGER
     language: eng
 
     # The data provider where plot data is stored.
-    # Current providers are:
+    # Current providers are: sqlite, mysql.
     DataProvider: sqlite
 
+    # contains settings for mysql provider to use when selected
+      MySQLSettings:
+      Host: 127.0.0.1
+      Port: 19133
+      Username: default
+      Password: password
+      DatabaseName: plots.db
 
     # Use an economy with MyPlot. This will allow for plot pricing such as claiming, clearing, etc.
     # Currently supported economy plugins: Economy$, PocketMoney
