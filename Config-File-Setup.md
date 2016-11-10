@@ -11,7 +11,7 @@ You can configure the plugin to your needs by editing the `config.yml` file foun
     #          |___/                        #
     #########################################
 
-    # The language that should be used in MyPlot
+    # The language pack that will be used for MyPlot
     # Available languages: eng, nl, vi, spa, chs, zho, deu
     #
     # English language pack by @Exxarion
