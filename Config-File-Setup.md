@@ -1,15 +1,14 @@
 You can configure the plugin to your needs by editing the `config.yml` file found in the `plugins\MyPlot` directory. Here is an example of a configured `config.yml` file:
 
     #########################################
-    # ___  ___       ______  _         _
-    # |  \/  |       | ___ \| |       | |
-    # | .  . | _   _ | |_/ /| |  ___  | |_
-    # | |\/| || | | ||  __/ | | / _ \ | __|
-    # | |  | || |_| || |    | || (_) || |_
-    # \_|  |_/ \__, |\_|    |_| \___/  \__|
-    #           __/ |
-    #          |___/
-    #
+    # ___  ___       ______  _         _    #
+    # |  \/  |       | ___ \| |       | |   # 
+    # | .  . | _   _ | |_/ /| |  ___  | |_  #
+    # | |\/| || | | ||  __/ | | / _ \ | __| #
+    # | |  | || |_| || |    | || (_) || |_  #
+    # \_|  |_/ \__, |\_|    |_| \___/  \__| #
+    #           __/ |                       #
+    #          |___/                        #
     #########################################
 
 
@@ -22,8 +21,9 @@ You can configure the plugin to your needs by editing the `config.yml` file foun
     language: eng
 
     # The data provider where plot data is stored.
-    # There is currently only one data provider: sqlite.
+    # Current providers are:
     DataProvider: sqlite
+
 
     # Use an economy with MyPlot. This will allow for plot pricing such as claiming, clearing, etc.
     # Currently supported economy plugins: Economy$, PocketMoney
