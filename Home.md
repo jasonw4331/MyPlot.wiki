@@ -9,7 +9,7 @@
 Have you ever seen those Java servers with PlotSquared and wondered "Why can't I have plots on my own Minecraft server?" 
 Well, now you can with **MyPlot** for PocketMine-MP!
 
-A list of commands and permissions can be found on the [Commands](https://github.com/jasonwynn10/MyPlot/wiki/Commands) and [Permissions](https://github.com/jasonwynn10/MyPlot/wiki/Permissions) pages along with a helpful config guide [here](https://github.com/jasonwynn10/MyPlot/wiki/Config-File-Setup).
+A list of commands and permissions can be found on the [Commands and Permissions page](https://github.com/jasonwynn10/MyPlot/wiki/Commands-And-Permissions) along with a helpful config guide [here](https://github.com/jasonwynn10/MyPlot/wiki/Config-File-Setup).
 
 Want to help create language packs? If you know a language that is not created yet, you can create a new language pack by opening a pull request! If the language you know is already created, you can help improve it by editing it. Many of the current resource packs are outdated anyway :P
 
