@@ -1,4 +1,16 @@
-Welcome to the MyPlot wiki! This wiki will teach you everything you need to know about MyPlot, from the features to the commands, to the player permissions needed to have plots!
-Much of MyPlot is based on [PlotMe](https://github.com/WorldCretornica/PlotMe-Core) and [PlotSquared](https://github.com/IntellectualSites/PlotSquared)
+[![Discord](https://img.shields.io/badge/chat-on%20discord-7289da.svg)](https://discord.gg/WrtbWTx)
+[![Poggit-Ci](https://poggit.pmmp.io/ci.shield/jasonwynn10/MyPlot/MyPlot)](https://poggit.pmmp.io/ci/jasonwynn10/MyPlot/MyPlot)
+[![Download count](https://poggit.pmmp.io/shield.dl.total/MyPlot)](https://poggit.pmmp.io/p/MyPlot)
+[![Build Status](https://travis-ci.org/jasonwynn10/MyPlot.svg?branch=master)](https://travis-ci.org/jasonwynn10/MyPlot)
+### **Create, manage, and build in protected plots. Keep your builds safe from griefers!**
 
-###### Note: MyPlot requires the Sqlite3 and MySQLi extensions to be added/enabled in your php build
+#### Official MyPlot precompiled builds can be found on [Poggit](https://poggit.pmmp.io/ci/jasonwynn10/MyPlot/MyPlot) at https://poggit.pmmp.io/ci/jasonwynn10/MyPlot/MyPlot
+
+Have you ever seen those Java servers with PlotSquared and wondered "Why can't I have plots on my own Minecraft server?" 
+Well, now you can with **MyPlot** for PocketMine-MP!
+
+A list of commands and permissions can be found on the [Commands](https://github.com/jasonwynn10/MyPlot/wiki/Commands) and [Permissions](https://github.com/jasonwynn10/MyPlot/wiki/Permissions) pages along with a helpful config guide [here](https://github.com/jasonwynn10/MyPlot/wiki/Config-File-Setup).
+
+Want to help create language packs? If you know a language that is not created yet, you can create a new language pack by opening a pull request! If the language you know is already created, you can help improve it by editing it. Many of the current resource packs are outdated anyway :P
+
+###### *NOTE:* MyPlot is designed to only support pmmp's version of the PocketMine-MP server software and will not work with third party builds. Any changes to the code in custom installations will not be supported. This includes removing SpoonDetector.
