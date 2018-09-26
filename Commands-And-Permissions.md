@@ -1,0 +1,309 @@
+MyPlot has only one command: `/plot` or its alias `/p`. This will list the subcommands by default, but should be used to access the subcommands. For example, you access the help subcommand with `/p help`. A list of all the available subcommands is shown below. Most of the subcommands require you to stand inside a plot for them to work.
+
+Keep in mind that you must include `/p` or `/plot` at the beginning when running one of the subcommands listed below.
+***
+<p style="font-size: 20px; text-decoration: none; color: black;"><strong>User</strong> commands and permissions</p>
+<table>
+                    <tr>
+                        <th>Notes</th>
+                        <th>Command</th>
+                        <th>Subcommand</th>
+                        <th>Parameter(s)</th>
+                        <th>Description</th>
+                        <th>Permission</th>
+                        <th>Parent Permission</th>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>claim</td>
+                        <td></td>
+                        <td>Claim the plot you're standing on</td>
+                        <td>myplot.command.claim</td>
+                        <td rowspan="22">myplot.command</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>auto</td>
+                        <td></td>
+                        <td>Auto claim the next free plot</td>
+                        <td>myplot.command.auto</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>home</td>
+                        <td>:1,2,3.. etc.</td>
+                        <td>Teleport to your plot home. Use :# if multiple homes</td>
+                        <td>myplot.command.home</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>list</td>
+                        <td></td>
+                        <td>List your own plots</td>
+                        <td>myplot.command.list</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>info</td>
+                        <td></td>
+                        <td>Displays info about the plot you're standing on</td>
+                        <td>myplot.command.info</td>
+                    </tr>
+                    <tr style="background-color:#fd9090;">
+                        <td>Currently does not work</td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>biome</td>
+                        <td>biome</td>
+                        <td>Change the biome of your plot</td>
+                        <td>myplot.command.biome</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>biomes</td>
+                        <td></td>
+                        <td>List available biomes</td>
+                        <td>myplot.command.biome</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>clear</td>
+                        <td></td>
+                        <td>Clear your plot</td>
+                        <td>myplot.command.clear</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>dispose</td>
+                        <td></td>
+                        <td>Dispose your plot</td>
+                        <td>myplot.command.dispose</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>deny</td>
+                        <td>player</td>
+                        <td>Deny a player from your plot</td>
+                        <td>myplot.command.denyplayer</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>undeny</td>
+                        <td>player</td>
+                        <td>Undeny a denied player from your plot</td>
+                        <td>myplot.command.undenyplayer</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>reset</td>
+                        <td></td>
+                        <td>Reset the plot you're standing on</td>
+                        <td>myplot.command.reset</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>middle</td>
+                        <td></td>
+                        <td>Teleport to the middle of your plot</td>
+                        <td>myplot.command.middle</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>addhelper</td>
+                        <td>player</td>
+                        <td>Grant a player build access on your plot</td>
+                        <td>myplot.command.add</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>removehelper</td>
+                        <td>player</td>
+                        <td>Remove an added players build access on your plot</td>
+                        <td>myplot.command.remove</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>name</td>
+                        <td>name</td>
+                        <td>Name your plot</td>
+                        <td>myplot.command.name</td>
+                    </tr>
+                    <tr style="background-color:#fd9090;">
+                        <td style="text-align:center;">Coming Soon</td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>like</td>
+                        <td></td>
+                        <td>Like the plot you are standing on</td>
+                        <td>myplot.command.like</td>
+                    </tr>
+                    <tr style="background-color:#fd9090;">
+                        <td style="text-align:center;">Coming Soon</td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>done</td>
+                        <td></td>
+                        <td>Mark your plot as done</td>
+                        <td>myplot.command.done</td>
+                    </tr>
+                    <tr>
+                    <tr style="background-color:#fd9090;">
+                        <td style="text-align:center;">Coming Soon</td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>buy</td>
+                        <td></td>
+                        <td>Buy the plot you're standing on (economy)</td>
+                        <td>myplot.command.buy</td>
+                    </tr>
+                    <tr style="background-color:#fd9090;">
+                        <td style="text-align:center;">Coming Soon</td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>sell</td>
+                        <td></td>
+                        <td>Sell your plot</td>
+                        <td>myplot.command.sell</td>
+                    </tr>
+                    <tr style="background-color:#fd9090;">
+                        <td style="text-align:center;">Coming Soon</td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>auction</td>
+                        <td></td>
+                        <td>Auction your plot</td>
+                        <td>myplot.command.auction</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4">Replace # with a number, or "unlimited" for infinite plots</td>
+                        <td>Limit the number of plots a user can claim/auto or buy</td>
+                        <td>myplot.claimplots.#</td>
+                        <td>myplot.claimplots</td>
+                    </tr>
+                </table>
+                <p style="font-size: 20px; text-decoration: none; color: #000000;"><strong>Admin</strong> commands and
+                    permissions</p>
+                <table>
+                    <tr>
+                        <th>Notes</th>
+                        <th>Command</th>
+                        <th>Subcommand</th>
+                        <th>Parameter(s)</th>
+                        <th>Description</th>
+                        <th>Permission</th>
+                        <th>Parent permission</th>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>claim</td>
+                        <td>player</td>
+                        <td>Claim a plot for another player</td>
+                        <td>myplot.admin.claim.other</td>
+                        <td rowspan="11">myplot.admin</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>list</td>
+                        <td>player</td>
+                        <td>List your another players plots</td>
+                        <td>myplot.admin.list</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>reset</td>
+                        <td></td>
+                        <td>Reset the plot you're standing on</td>
+                        <td>myplot.admin.reset</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>dispose</td>
+                        <td>player</td>
+                        <td>Dispose your plot</td>
+                        <td>myplot.admin.dispose</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>denyplayer</td>
+                        <td>player</td>
+                        <td>Deny a player from another players plot</td>
+                        <td>myplot.admin.denyplayer</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>undenyplayer</td>
+                        <td>player</td>
+                        <td>Undeny a denied player from another players plot</td>
+                        <td>myplot.admin.undenyplayer</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>warp</td>
+                        <td>X;Z</td>
+                        <td>Teleport to a plot</td>
+                        <td>myplot.admin.warp</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>middle</td>
+                        <td></td>
+                        <td>Teleport to the middle of a plot</td>
+                        <td>myplot.admin.middle</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td>setowner</td>
+                        <td>player</td>
+                        <td>Set a new plot owner of the plot you're standing on</td>
+                        <td>myplot.admin.setowner</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4"></td>
+                        <td>Bypass plot denial</td>
+                        <td>plot.admin.bypassdeny</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4"></td>
+                        <td>Build anywhere!</td>
+                        <td>myplot.admin.build</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4"></td>
+                        <td>Build on any plot!</td>
+                        <td>myplot.admin.build.plot</td>
+                        <td>myplot.admin.build</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4"></td>
+                        <td>Build on any road!</td>
+                        <td>myplot.admin.build.road</td>
+                        <td>myplot.admin.build</td>
+                    </tr>
+                    <tr style="background-color:#fd9090;">
+                        <td style="text-align:center;">Coming Soon</td>
+                        <td><strong>/plot</strong> (/plot,/p)</td>
+                        <td><strong>genversion</strong></td>
+                        <td>generator name</td>
+                        <td>Returns the version of the MyPlot Generator you are using</td>
+                        <td>myplot.genversion.access</td>
+                        <td>myplot.genversion</td>
+                    </tr>
+                </table>
