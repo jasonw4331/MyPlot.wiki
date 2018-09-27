@@ -1,8 +1,10 @@
-### Q: Help! I'm getting this error about sqlite3 not being loaded.
+#### Q: Help! I'm getting this error about an extension not being loaded.
 
 >Required extension sqlite3 not loaded
 
-### A: MyPlot requires Sqlite3 and MySQLi extensions to be added/enabled in your php build. To resolve this issue, follow the instructions below.
+>Required extension mysqli not loaded
+
+#### A: MyPlot requires Sqlite3 and MySQLi extensions to be added/enabled in your php build. To resolve this issue, follow the instructions below.
 
 **Windows Binaries:** `serverFolder/bin/php/php.ini` and uncomment these one of the two lines by removing the `;` in front.
 * `;extension=php_mysqli.dll` - for mysql
@@ -10,22 +12,23 @@
 
 **Linux Binaries:** should already be enabled by default.
 
-### Q: What are the permissions?
+#### Q: I keep getting this error, causing the plugin to disable. How can I fix this?
+>Error: "Class 'spoondetector\SpoonDetector' not found" (EXCEPTION)
 
-### A: Visit the [Commands and Permissions Page](https://github.com/jasonwynn10/MyPlot/wiki/Commands-And-Permissions)
+#### A: If you experience this error, most likely you downloaded the plugin directly from GitHub. Instead, please download an official build from [Poggit](https://poggit.pmmp.io/ci/jasonwynn10/MyPlot/MyPlot).
 
-### Q: I edited my config file, why isn't MyPlot working?
+#### Q: I only want some players to be able to use a specific command. What permission should I give?
 
-### A: The MyPlot config must be edited like the examples found [here](https://github.com/jasonwynn10/MyPlot/wiki/Config-File-Setup). Is the formatting correct? You may want to check it.
+#### A: MyPlot has an extensive list of subcommands and permissions which can be found by visiting the [Commands and Permissions Page](https://github.com/jasonwynn10/MyPlot/wiki/Commands-And-Permissions) on this wiki.
 
-### Q: Why is my generator not working?
+#### Q: I edited my config file, why isn't MyPlot working?
 
-### A: Generators aren't fully implemented yet. I recommend asking the creator to see if they can fix the issue.
+#### A: The MyPlot config must be edited like the examples found [here](https://github.com/jasonwynn10/MyPlot/wiki/Config-File-Setup).
+* Config files can also be "corrupted" by editing them in a text editor (like windows notepad) which uses different line endings.
 
-### Q: I keep getting this error, causing the plugin to disable. How can I fix this?
-> Error: "Class 'spoondetector\SpoonDetector' not found" (EXCEPTION)
+#### Q: Why is my plot world generator not working?
 
-### A: If you experience this error, most likely you downloaded the plugin directly from GitHub. Instead, please download an official build from [Poggit](https://poggit.pmmp.io/ci/jasonwynn10/MyPlot/MyPlot).
+#### A: Custom generators aren't fully implemented yet. I recommend asking the creator to see if they can fix the issue.
 
 
 ## Reporting an issue
