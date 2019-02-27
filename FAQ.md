@@ -17,6 +17,11 @@
 
 #### A: If you experience this error, most likely you downloaded the plugin directly from GitHub. Instead, please download an official build from [Poggit](https://poggit.pmmp.io/ci/jasonwynn10/MyPlot/MyPlot).
 
+#### Q: How can I let players own more than 2 plots?
+
+#### A: MyPlot has a unique permission system which allows you to give the permission `myplot.claimplots.#` with any number at the end to set the maximum number of plots a player can claim.
+ * To lower the maximum plot amount below 2, you will need to unset the `myplot.claimplots.2` permission from affected players and then set a new permission.
+
 #### Q: I only want some players to be able to use a specific command. What permission should I give?
 
 #### A: MyPlot has an extensive list of subcommands and permissions which can be found by visiting the [Commands and Permissions Page](https://github.com/jasonwynn10/MyPlot/wiki/Commands-And-Permissions) on this wiki.
